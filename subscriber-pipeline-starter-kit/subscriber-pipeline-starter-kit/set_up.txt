@@ -1,0 +1,13 @@
+Necessary Files:
+Download our starter kit for the project. When you unzip this kit, you should find a folder named /dev containing two databases:
+
+cademycode.db
+cademycode_updated.db
+Use the first database to explore the data and develop your project code. Once your code is complete, use the updated database to test your update process.
+
+Going off platform:
+For this particular project, you will be using Jupyter Notebooks, bash scripting, and Python. If you need help with your setup, read our articles about getting started off platform:
+
+Command Line Interface Setup
+Setting up Python and Jupyter with Anaconda
+Getting Started with Jupyter
